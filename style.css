@@ -23,7 +23,7 @@ p{margin:0 0 1em}
 .hero{padding:26px 0 30px}
 .eyebrow{display:inline-block;background:var(--soft);color:var(--green-d);font-weight:700;font-size:.9rem;padding:5px 12px;border-radius:99px;margin-bottom:14px}
 .lead{font-size:1.2rem;color:var(--muted);max-width:40em}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:99px;background:var(--green);color:#fff;font:700 1.05rem/1 inherit;font-family:inherit;text-decoration:none;border:0;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:99px;background:var(--green);color:#fff;font-weight:700;font-size:1.05rem;line-height:1;font-family:inherit;text-decoration:none;border:0;cursor:pointer}
 .btn:hover{background:var(--green-d)}
 .btn.block{width:100%}
 .notice{background:var(--warn);border:2px solid var(--sun);border-radius:var(--r);padding:18px 20px;margin:0}
