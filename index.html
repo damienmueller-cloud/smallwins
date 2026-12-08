@@ -19,6 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.className+=" js";</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -29,11 +30,11 @@
 </div></header>
 <main id="main">
 
-<section class="hero"><div class="wrap">
+<section class="hero"><div class="sun" aria-hidden="true"></div><div class="wrap">
   <p class="eyebrow">Free &middot; Available now &middot; Australia, 18+</p>
   <h1>One small win a day.</h1>
   <p class="lead">A friendly AI assistant texts you in the morning to set 1&ndash;3 small goals, then rings you at 6pm to see how it went and plan tomorrow. Free, and you can stop whenever you like.</p>
-  <p><a class="btn" href="#signup">Sign up, it&rsquo;s free</a></p>
+  <p class="hero-cta"><a class="btn btn-warm" href="#signup">Sign up, it&rsquo;s free</a> <a class="btn ghost" href="#pick">Pick a small win</a></p>
   <p class="small">Run personally by Damien. Not a business, not a charity.</p>
 </div></section>
 
@@ -54,12 +55,36 @@
   </div>
 </div></section>
 
+
+<section id="pick" class="reveal"><div class="wrap">
+  <h2>Pick a small win for today</h2>
+  <p class="lead" style="font-size:1.05rem">Tap one. Tiny counts.</p>
+  <div class="win-grid" id="win-grid"></div>
+  <div class="picker-actions"><button class="btn ghost" type="button" id="shuffle">&#127922; Give me another idea</button></div>
+  <p class="cheer" id="cheer" role="status" aria-live="polite"></p>
+  <canvas class="confetti" id="confetti" aria-hidden="true" hidden></canvas>
+</div></section>
+
+<section class="alt reveal" id="mood"><div class="wrap">
+  <h2>How are you feeling right now?</h2>
+  <div class="moods" role="group" aria-label="Pick how you feel">
+    <button class="mood" type="button" data-m="0" aria-pressed="false"><span class="e" aria-hidden="true">&#128546;</span><span class="l">Really low</span></button>
+    <button class="mood" type="button" data-m="1" aria-pressed="false"><span class="e" aria-hidden="true">&#128533;</span><span class="l">A bit low</span></button>
+    <button class="mood" type="button" data-m="2" aria-pressed="false"><span class="e" aria-hidden="true">&#128528;</span><span class="l">Okay</span></button>
+    <button class="mood" type="button" data-m="3" aria-pressed="false"><span class="e" aria-hidden="true">&#128578;</span><span class="l">Pretty good</span></button>
+    <button class="mood" type="button" data-m="4" aria-pressed="false"><span class="e" aria-hidden="true">&#128522;</span><span class="l">Great</span></button>
+  </div>
+  <div class="mood-out" id="mood-out" role="status" aria-live="polite"></div>
+  <p class="streak" id="streak" hidden>&#128293; <span id="streak-n"></span></p>
+  <p class="small" style="margin-top:8px">Your mood pick and your &ldquo;shown up&rdquo; count stay on this device only. Nothing is sent anywhere.</p>
+</div></section>
+
 <section class="alt" id="how"><div class="wrap">
   <h2>How it works</h2>
-  <ol class="steps">
-    <li class="card"><span class="n" aria-hidden="true">1</span><h3>Morning text</h3><p style="margin:0">Before midday, your time, you get a text asking for 1&ndash;3 small things you&rsquo;d like to do today. Tiny counts.</p></li>
-    <li class="card"><span class="n" aria-hidden="true">2</span><h3>6pm call</h3><p style="margin:0">At 6pm (or a time you pick) the assistant rings to see how the day went. No judgement.</p></li>
-    <li class="card"><span class="n" aria-hidden="true">3</span><h3>Plan tomorrow</h3><p style="margin:0">Missed something? That&rsquo;s fine. If your confidence is low, you&rsquo;ll shrink the goal until it feels doable.</p></li>
+  <ol class="steps reveal" id="steps">
+    <li class="card"><span class="n" aria-hidden="true">1</span><span class="ic" aria-hidden="true">&#128172;</span><h3>Morning text</h3><p style="margin:0">Before midday, your time, you get a text asking for 1&ndash;3 small things you&rsquo;d like to do today. Tiny counts.</p></li>
+    <li class="card"><span class="n" aria-hidden="true">2</span><span class="ic" aria-hidden="true">&#128222;</span><h3>6pm call</h3><p style="margin:0">At 6pm (or a time you pick) the assistant rings to see how the day went. No judgement.</p></li>
+    <li class="card"><span class="n" aria-hidden="true">3</span><span class="ic" aria-hidden="true">&#127881;</span><h3>Plan tomorrow</h3><p style="margin:0">Missed something? That&rsquo;s fine. If your confidence is low, you&rsquo;ll shrink the goal until it feels doable.</p></li>
   </ol>
 </div></section>
 
@@ -151,5 +176,6 @@
 </div></footer>
 <!-- FUTURE: a donation / "support this service" button could go here (e.g. in the footer or after the sign-up section).
      Deliberately left out for now. Fundraising for a mental health service may need approvals (Qld/NSW), so get advice before adding any ask. -->
+<script src="app.js" defer></script>
 </body>
 </html>
