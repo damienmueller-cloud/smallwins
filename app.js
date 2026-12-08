@@ -4,8 +4,11 @@
   // Scroll reveals
   var reveals = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window && !reduce) {
+    reveals.forEach(function(el){
+      if (el.getBoundingClientRect().top > innerHeight * 0.9) el.classList.add('pending');
+    });
     var io = new IntersectionObserver(function(es){
-      es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+      es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.remove('pending'); e.target.classList.add('in'); io.unobserve(e.target); } });
     }, {threshold:0.15});
     reveals.forEach(function(el){ io.observe(el); });
   } else {
