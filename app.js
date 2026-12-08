@@ -68,7 +68,7 @@
     });
   }
   function nextFour(){
-    if (order.length < 4) { var pool = WINS.filter(function(w){ return shown.indexOf(w)===-1; }); var rest = shuffleArr(shown.slice()); order = shuffleArr(pool).concat(rest); // no duplicates within a set }
+    if (order.length < 4) { var pool = WINS.filter(function(w){ return shown.indexOf(w)===-1; }); var rest = shuffleArr(shown.slice()); order = shuffleArr(pool).concat(rest); } // no duplicates within a set
     shown = order.splice(0,4);
     render();
   }
