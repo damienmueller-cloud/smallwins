@@ -81,9 +81,9 @@ body{background:#fffaf3}
 .hero .lead{color:#4a2c1c}
 .hero .small{color:#4a2c1c}
 .sun{position:absolute;right:-60px;top:-70px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,#fff6c9 0%,#ffd75e 45%,rgba(255,190,80,0) 72%);z-index:0;pointer-events:none}
-.btn-warm{background:var(--coral);box-shadow:0 6px 0 #a3371a}
+.btn-warm{background:#b8401a;box-shadow:0 6px 0 #7e2a10}
 .btn-warm:hover{background:var(--coral-d)}
-.btn-warm:active{transform:translateY(3px);box-shadow:0 3px 0 #a3371a}
+.btn-warm:active{transform:translateY(3px);box-shadow:0 3px 0 #7e2a10}
 .btn.ghost{background:#fff;color:#8a3410;border:2px solid #e8b48f;box-shadow:none}
 .hero-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .win-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:6px 0 16px}
