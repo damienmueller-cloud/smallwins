@@ -68,3 +68,5 @@ footer p{margin:0 0 .7em}
  .two{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.logo{white-space:nowrap}
+@media(max-width:520px){.logo{font-size:19px}nav a{font-size:15px;padding:0 5px}nav a[href="privacy.html"]{display:none}}
