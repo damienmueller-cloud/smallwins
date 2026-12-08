@@ -101,12 +101,12 @@
     <p>Pop your details in and I&rsquo;ll set you up. I do this personally and places are limited, so there may be a short wait. I&rsquo;ll text you once to say hello and confirm before anything starts.</p>
     <p class="small"><strong>Please don&rsquo;t put any health details in this form.</strong> We only need your first name, mobile and time zone. Read the <a href="privacy.html">privacy page</a> to see what we keep and why.</p>
   </div>
-  <form action="https://formsubmit.co/damienmueller@gmail.com" method="POST" aria-label="Sign-up form">
-    <input type="hidden" name="_subject" value="Small Wins sign-up">
-    <input type="hidden" name="_next" value="https://damienmueller-cloud.github.io/smallwins/thanks.html">
-    <input type="hidden" name="_captcha" value="false">
-    <input type="hidden" name="_template" value="table">
-    <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+  <form action="https://api.web3forms.com/submit" method="POST" aria-label="Sign-up form">
+    <input type="hidden" name="access_key" value="ed0d20fb-1ed0-45bd-b3b3-2c3234c48c0c">
+    <input type="hidden" name="subject" value="Small Wins sign-up">
+    <input type="hidden" name="from_name" value="Small Wins">
+    <input type="hidden" name="redirect" value="https://damienmueller-cloud.github.io/smallwins/thanks.html">
+    <input type="checkbox" name="botcheck" class="hp" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
     <div class="f"><label for="first_name">First name</label><input id="first_name" name="first_name" type="text" autocomplete="given-name" required maxlength="60"></div>
     <div class="f"><label for="mobile">Mobile number <span class="hint">Australian mobile, e.g. 04xx xxx xxx</span></label><input id="mobile" name="mobile" type="tel" inputmode="tel" autocomplete="tel" required maxlength="20" pattern="[0-9 +()\-]{8,20}"></div>
     <div class="f"><label for="time_zone">Your state / time zone</label>
